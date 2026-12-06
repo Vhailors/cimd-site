@@ -1,0 +1,1 @@
+{"token_endpoint_auth_method": "private_key_jwt", "jwks_uri": "https://vhailors.github.io/cimd-site/jwks.json"}
